@@ -45,7 +45,7 @@ Working at Logos rewarded me for asking these questions. It's a place where "who
 
 ## What local first actually means
 
-The term comes from a 2019 essay by Ink & Switch, [Local-first software: you own your data, in spite of the cloud](https://www.inkandswitch.com/local-first/). The idea is simple: **the primary copy of your data lives on your device and the cloud, if there is one, is just a way to sync it.**
+The idea is simple: **the primary copy of your data lives on your device and the cloud, if there is one, is just a way to sync it.**
 
 Compare that with how most software works today. In a typical SaaS app, the real copy of your data lives on the company's servers and your device holds a temporary view of it. If you lose your internet connection, the app stops working. If the company shuts down, your data goes with it. If they double the price, you pay or you leave and leaving usually means losing your work.
 

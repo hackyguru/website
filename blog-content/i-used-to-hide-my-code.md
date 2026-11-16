@@ -73,6 +73,18 @@ That's bad news for any business whose main advantage was "we wrote the code so 
 
 AI also makes local first more practical. A few years ago, running a capable model meant calling someone's API. Today, tools like [Ollama](https://ollama.com/) let you run strong open-weight models on a laptop or a modest home server. The same shift is happening across the stack: local databases, sync engines and peer-to-peer networking libraries are much better than they were. I explored what this looks like for AI inference in [Xenia](/articles/logos-ai-inference), a peer-to-peer inference marketplace with no server in the middle.
 
+## The tweet that blew up
+
+I got a taste of how many people feel this way back in September. After 18 months of paying for a WHOOP subscription, I kept the strap, cancelled the subscription and moved everything onto zhoop, my fork of noop. It runs fully local and my data never leaves my phone. I posted about it almost as an aside:
+
+<https://x.com/hackyguru/status/2104611154559742444>
+
+I expected a handful of likes from friends. Instead it picked up close to 10,000 likes and hundreds of replies. People weren't excited about a fitness tracker. They were excited by the idea that you can buy a piece of hardware, keep it and stop paying rent to use it.
+
+That's the part that stuck with me. For years, the subscription was simply the price of using a product. Nobody liked it, but the alternative meant building your own app for the device or giving it up. AI has made that alternative something one person can build over a weekend, so the subscription now has to justify itself. When it can't, people leave and take their data with them.
+
+I don't think this was a one-off. It's an early sign of the same shift: people want to own their software and their data, not rent them. A fitness strap was just an easy first example, because the hardware was already paid for and the subscription was the only thing standing in the way. The same thing will happen to every product that charges rent for access to something you already own. This is just the beginning.
+
 ## Evolution of business models in the AI landscape
 
 If code is no longer the moat, what is? A lot of projects are now working out how to make money once their code is public. The models that I think hold up all charge for something other than access to the code:

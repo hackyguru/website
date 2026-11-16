@@ -8,6 +8,7 @@ import Scramble from '@/components/hooks/scramble';
 import EndFooter from '@/components/ui/end-footer';
 import ArticleThumbnail from '@/components/ui/article-thumbnail';
 import AiDisclosure from '@/components/ui/ai-disclosure';
+import TweetEmbed, { TWEET_URL_RE } from '@/components/ui/tweet-embed';
 
 export async function getStaticPaths() {
   const posts = await getSortedPostsData();
@@ -48,6 +49,15 @@ export default function BlogPostPage({ post }) {
   )}${coverImage ? `&image=${encodeURIComponent(coverImage)}` : ""}`;
 
   const customRenderers = {
+    // A paragraph holding nothing but a link to a tweet becomes an embed.
+    p({ node, children, ...props }) {
+      const only = node?.children?.length === 1 ? node.children[0] : null;
+      const href = only?.tagName === 'a' ? only.properties?.href : null;
+      if (href && TWEET_URL_RE.test(href)) {
+        return <TweetEmbed url={href} />;
+      }
+      return <p {...props}>{children}</p>;
+    },
     code({ node, inline, className, children, ...props }) {
       const match = /language-(\w+)/.exec(className || '');
       const language = match ? match[1] : '';

@@ -7,7 +7,7 @@ tags: ["Parallel societies","Technical"]
 coverImage: "/blog/fieldstation.png"
 aiAssisted: true
 ---
-> Disclaimer: The content here is my personal opinion and does not represent the collective opinion of any organization.
+> Disclaimer
 
 # Field Station Rajasthan: A Sovereign Playground for a Sovereign Stack
 

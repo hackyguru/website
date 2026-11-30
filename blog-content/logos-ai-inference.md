@@ -8,7 +8,7 @@ coverImage: "/blog/xenia.png"
 aiAssisted: true
 ---
 
-> Disclaimer : The content here is based on my personal opinion and does not represent the collective opinion of any organization.
+> Disclaimer
 
 Every AI app you have ever built talks to someone's server. You get an API key, you POST to a URL and a company decides what you are allowed to ask. The model runs on their hardware, the prompt sits in their logs and the bill arrives at the end of the month.
 

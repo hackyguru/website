@@ -7,7 +7,7 @@ tags: ["AI", "Web3", "Privacy", "Technical"]
 coverImage: "/blog/hidemycode.png"
 aiAssisted: true
 ---
-> Disclaimer: The content here is my personal opinion and does not represent the collective opinion of any organization.
+> Disclaimer
 
 # I used to hide my code
 

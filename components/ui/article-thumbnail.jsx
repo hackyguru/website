@@ -31,7 +31,7 @@ export function NoisyGradient({ seed = "" }) {
 
 // Article thumbnail that falls back to a noisy gray gradient if the image
 // is missing or fails to load. Expects a positioned (relative) parent.
-export default function ArticleThumbnail({ src, alt, className = "", sizes, seed }) {
+export default function ArticleThumbnail({ src, alt, className = "", sizes, seed, style }) {
   const [failed, setFailed] = useState(!src);
 
   if (failed) return <NoisyGradient seed={seed || alt || src} />;
@@ -43,6 +43,7 @@ export default function ArticleThumbnail({ src, alt, className = "", sizes, seed
       fill
       sizes={sizes}
       className={className}
+      style={style}
       onError={() => setFailed(true)}
     />
   );

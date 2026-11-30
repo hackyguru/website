@@ -7,7 +7,7 @@ tags: ["Storage", "Web3","Technical"]
 coverImage: "/blog/codex-testnet.png"
 ---
 
-> Disclaimer : The content here is based on my personal opinion and does not represent the collective opinion of any organization.
+> Disclaimer
 
 Codex Storage is the storage component of the [Logos technology stack](https://logos.co/) - a suite of permissionless networks and protocols that can enable developers to build truly decentralized applications. Being a core contributor at [Institute of Free Technology](https://free.technology), my role as the Developer Relations Lead is to advocate some amazing technologies backed by the original web3 ethos (which is long forgotten in a lot of current ecosystems) and improve the developer experience. This article highlights my thought process behind my recent contributions to Codex and could be useful for devrels who are exploring avenues to make a seamless developer / node operator onboarding.
 

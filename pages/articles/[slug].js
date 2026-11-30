@@ -9,6 +9,7 @@ import EndFooter from '@/components/ui/end-footer';
 import ArticleThumbnail from '@/components/ui/article-thumbnail';
 import AiDisclosure from '@/components/ui/ai-disclosure';
 import TweetEmbed, { TWEET_URL_RE } from '@/components/ui/tweet-embed';
+import Disclaimer, { DISCLAIMER_RE, hastText } from '@/components/ui/disclaimer';
 
 export async function getStaticPaths() {
   const posts = await getSortedPostsData();
@@ -40,7 +41,7 @@ export async function getStaticProps({ params }) {
 }
 
 export default function BlogPostPage({ post }) {
-  const { title, date, author, content, coverImage, description, aiAssisted, aiNote } = post;
+  const { title, date, author, content, coverImage, coverPosition, description, aiAssisted, aiNote } = post;
 
   const ogImage = `https://hackyguru.com/api/og?title=${encodeURIComponent(
     title
@@ -57,6 +58,14 @@ export default function BlogPostPage({ post }) {
         return <TweetEmbed url={href} />;
       }
       return <p {...props}>{children}</p>;
+    },
+    // A blockquote starting with "Disclaimer:" becomes a styled callout.
+    blockquote({ node, children, ...props }) {
+      const text = hastText(node).trim();
+      if (DISCLAIMER_RE.test(text)) {
+        return <Disclaimer text={text.replace(DISCLAIMER_RE, '')} />;
+      }
+      return <blockquote {...props}>{children}</blockquote>;
     },
     code({ node, inline, className, children, ...props }) {
       const match = /language-(\w+)/.exec(className || '');
@@ -115,6 +124,9 @@ export default function BlogPostPage({ post }) {
             alt="Cover Image"
             seed={post.slug || title}
             sizes="100vw"
+            // Optional frontmatter, e.g. coverPosition: "top" or "center 20%",
+            // to choose which part of the cover stays visible when cropped.
+            style={coverPosition ? { objectPosition: coverPosition } : undefined}
             className="object-cover opacity-50"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#121212] via-[#121212]/50 to-transparent" />

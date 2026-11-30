@@ -4,7 +4,7 @@ import { BackgroundGradient } from './background-gradient';
 import { HoverBorderGradient } from './hover-border-gradient';
 
 const BlogCard = ({ post }) => {
-  const { title, description, date, author, tags, coverImage, slug, link } = post;
+  const { title, description, date, author, tags, coverImage, coverPosition, slug, link } = post;
 
   return (
 
@@ -16,6 +16,7 @@ const BlogCard = ({ post }) => {
           seed={slug || title}
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover"
+          style={coverPosition ? { objectPosition: coverPosition } : undefined}
         />
       </div>
       <div className="p-4 flex flex-col flex-1 min-w-0">

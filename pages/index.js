@@ -6,7 +6,7 @@ import { Mail, Github, Twitter, Instagram, Linkedin, MapPin } from "lucide-react
 import Scramble from "@/components/hooks/scramble";
 
 const columnA = [
-  { src: "/portfolio16.jpg", title: "Porto, Portugal" },
+  { src: "/portfolio16.jpg", title: "Old Trafford, Manchester" },
   { src: "/portfolio6.jpeg", title: "London, UK" },
   { src: "/portfolio4.jpg", title: "Cape Cod, USA" },
   { src: "/portfolio11.jpg", title: "Wayanad, India" },

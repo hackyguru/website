@@ -36,7 +36,7 @@ export default function Talks() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 px-4 py-8 md:px-6 md:py-12">
 
         {talksContent.map((talk, index) => (
-          <a  href={talk.href} key={index} target="_blank" rel="noopener noreferrer" className="block h-full"> 
+          <a  href={talk.href || undefined} key={index} target="_blank" rel="noopener noreferrer" className="block h-full"> 
             <div className="h-full bg-[#121212] border border-white/10 overflow-hidden hover:border-white/20 transition-colors group flex flex-col">
               <div className="w-full aspect-video relative overflow-hidden bg-zinc-900">
                 <Image 
@@ -57,9 +57,11 @@ export default function Talks() {
                   <span className="text-xs font-mono text-zinc-500">
                      {talk.place}
                   </span>
-                  <span className="text-xs text-zinc-600 group-hover:text-white transition-colors">
-                    ↗
-                  </span>
+                  {talk.href && (
+                    <span className="text-xs text-zinc-600 group-hover:text-white transition-colors">
+                      ↗
+                    </span>
+                  )}
                 </div>
               </div>
             </div>

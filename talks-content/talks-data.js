@@ -1,5 +1,12 @@
 const talksContent = [
     {
+      title: 'Intersection of Local-first, privacy and web3',
+      conference: 'Cypherpunk Congress Mumbai 2026',
+      href: '',
+      place: 'Mumbai',
+      image: '/talks/20.jpeg'
+    },
+    {
       title: 'Decentralised communication infrastructure for dapps - Waku',
       conference: 'Dappcon Berlin 2024',
       href: 'https://www.youtube.com/watch?v=syy8TZzOgpU',

@@ -27,7 +27,13 @@ That's how I ended up in software like rekordbox, which is what a lot of DJs use
 
 A lot of that is the craft, and I don't want it to go away. But as a developer who is used to having an AI next to me while I code, I kept seeing room for new features. Why can't I ask my decks for something? Why can't the software suggest the next song, show me how it would mix it and let me take over halfway?
 
-Waddle is my attempt at that, and yes, the controller works with it.
+## then claude code played a bachelor party
+
+Earlier this month I made Claude Code DJ at my friend's bachelor party in Bangalore. It was a house party, and my friends and the people who turned up found it exciting.
+
+That was the root idea behind Waddle. Developers already have editors like Cursor, where an AI works next to you in the same window. I wanted that for DJs.
+
+Waddle is my attempt at it, and yes, the controller works with it.
 
 ## a copilot, not an autopilot
 
